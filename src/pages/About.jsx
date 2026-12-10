@@ -32,7 +32,7 @@ export default function About() {
     <section className="section-pad about-main">
       <div className="container about-grid">
         <div className="about-photo image-frame">
-          <img src={founderBarber.image} alt="Inside Jabless Barbing Salon" />
+          <img src={salon.heroPoster} alt="Inside Jabless Barbing Salon" />
         </div>
 
         <div>

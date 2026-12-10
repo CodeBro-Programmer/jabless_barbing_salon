@@ -11,7 +11,7 @@ const barbers = [
 
   experience: "",
 
-  image: "/images/barber-portrait.jpg",
+  image: "/assets/images/founder.jpg",
 
   interviewVideo: "/videos/barber-interview.mp4",
 
@@ -27,7 +27,7 @@ const barbers = [
 
   experience: "",
 
-  image: "/images/barber-portrait.jpg",
+  image: "/assets/images/great_janeiro.jpg",
 
   interviewVideo: "/videos/barber-interview.mp4",
 

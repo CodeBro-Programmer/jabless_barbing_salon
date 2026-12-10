@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
-import barber from "../data/barber";
+import barbers from "../data/barber";
 
 export default function BarberStory() {
   return (
@@ -9,7 +9,7 @@ export default function BarberStory() {
 
         <div className="story-image image-frame">
           <img
-            src={barber.image}
+            src={barbers[0].image}
             alt="The barber behind Jabless Barbing Salon"
             loading="lazy"
           />
@@ -27,17 +27,17 @@ export default function BarberStory() {
             THE PERSON BEHIND THE CRAFT
           </p>
 
-          <h2>{barber.title}</h2>
+          <h2>{barbers[0].title}</h2>
 
-          <p>{barber.biography}</p>
+          <p>{barbers[0].biography}</p>
 
-          {barber.experience && (
-            <p>{barber.experience}</p>
+          {barbers[0].experience && (
+            <p>{barbers[0].experience}</p>
           )}
 
-          {barber.philosophy && (
+          {barbers[0].philosophy && (
             <blockquote>
-              "{barber.philosophy}"
+              "{barbers[0].philosophy}"
             </blockquote>
           )}
 

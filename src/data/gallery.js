@@ -22,7 +22,7 @@ const gallery = [
     category: "Behind the scenes",
     type: "video",
     src: "/assets/videos/barber-at-work.mp4",
-    poster: "/images/gallery-03.jpg",
+    poster: "/assets/images/craft.jpg",
     alt: "Barber working at Jabless Barbing Salon",
   },
   {
@@ -30,7 +30,7 @@ const gallery = [
     title: "Sharp Finish",
     category: "Haircuts",
     type: "image",
-    src: "/images/gallery-04.jpg",
+    src: "/assets/images/sharp_finish.jpg",
     alt: "Finished haircut at Jabless Barbing Salon",
   },
   {
@@ -38,7 +38,7 @@ const gallery = [
     title: "Detail Work",
     category: "Fades",
     type: "image",
-    src: "/images/gallery-05.jpg",
+    src: "/assets/images/detailed_work.jpg",
     alt: "Barbering detail at Jabless Barbing Salon",
   },
   {
@@ -47,7 +47,7 @@ const gallery = [
     category: "Behind the scenes",
     type: "video",
     src: "/assets/videos/salon-experience.mp4",
-    poster: "/images/gallery-06.jpg",
+    poster: "/assets/images/experience.jpg",
     alt: "Inside Jabless Barbing Salon",
   },
 ];

@@ -33,7 +33,7 @@ const services = [
     description: "Finishing and styling to bring your chosen look together.",
     price: null,
     duration: "",
-    image: "/images/service-styling.jpg",
+    image: "/assets/images/hair_styling.jpg",
     available: true
   }
 ];
