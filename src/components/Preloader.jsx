@@ -15,7 +15,7 @@ export default function Preloader({ onComplete }) {
 
   return (
     <div className="preloader">
-      <div className="loader-mark"><img src={salon.logo} alt="" /><span>J</span></div>
+      <div className="loader-mark"><img src={salon.logo} alt="" /><span></span></div>
       <p>JABLESS <i>BARBING SALON</i></p>
       <div className="loader-track"><span className="loader-line" /></div>
     </div>
