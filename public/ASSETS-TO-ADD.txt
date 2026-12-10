@@ -1,0 +1,19 @@
+Add the salon's real, optimized media to these paths (or update the paths in src/data):
+
+IMAGES:
+- /images/hero-poster.jpg
+- /images/barber-portrait.jpg
+- /images/salon-interior.jpg
+- /images/service-classic.jpg
+- /images/service-fade.jpg
+- /images/service-beard.jpg
+- /images/service-styling.jpg
+- /images/gallery-01.jpg through /images/gallery-06.jpg
+
+VIDEOS:
+- /videos/jabless-hero.mp4
+- /videos/barber-interview.mp4
+- /videos/barber-at-work.mp4
+- /videos/salon-experience.mp4
+
+The project intentionally does not invent salon photos, customer reviews, the barber's personal story, or confirmed service prices.
